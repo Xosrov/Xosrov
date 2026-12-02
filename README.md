@@ -5,10 +5,10 @@ mindmap
   root((Hello!))
     )Weather(
         (Clouds)
-        (broken clouds)
+        (overcast clouds)
     {{Local}}
-        (Updated 08:04 UTC)
-        (1 Dec 2026)
+        (Updated 09:44 UTC)
+        (2 Dec 2026)
     Location
         (Karlsruhe)
 ```
