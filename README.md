@@ -7,7 +7,7 @@ mindmap
         (Clear)
         (clear sky)
     {{Local}}
-        (Updated 14:53 UTC)
+        (Updated 23:36 UTC)
         (5 Dec 2026)
     Location
         (Karlsruhe)
