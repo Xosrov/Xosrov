@@ -4,10 +4,10 @@ Hi there, I'm Alireza :wave:
 mindmap
   root((Hello!))
     )Weather(
-        (Clouds)
-        (broken clouds)
+        (Clear)
+        (clear sky)
     {{Local}}
-        (Updated 11:22 UTC)
+        (Updated 16:30 UTC)
         (20 Dec 2026)
     Location
         (Karlsruhe)
